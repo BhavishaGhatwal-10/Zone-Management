@@ -1,12 +1,12 @@
-# 📦 Zone Management System 
+#  Zone Management System 
 
-## 📌 Overview
+## 📌 Overview:
 
 The **Zone Management System** is a simple Java-based console application that allows users to manage zones efficiently. It supports basic CRUD (Create, Read, Update, Delete) operations using an in-memory list.
 
 ---
 
-## ✨ Features
+## ✨ Features:
 
 * ➕ Add a new Zone
 * 📋 View all Zones
@@ -16,7 +16,7 @@ The **Zone Management System** is a simple Java-based console application that a
 
 ---
 
-## 🏗️ Project Structure
+## 🏗️ Project Structure:
 
 ```
 ZoneManagementSystem/
@@ -28,7 +28,7 @@ ZoneManagementSystem/
 
 ---
 
-## 🧩 Classes Description
+## 🧩 Classes Description:
 
 ### 🔹 Zone.java
 
@@ -47,7 +47,7 @@ Includes:
 
 ---
 
-### 🔹 ZoneManager.java
+### 🔹 ZoneManager.java:
 
 Handles all zone operations:
 
@@ -61,7 +61,7 @@ Uses `ArrayList<Zone>` for storage.
 
 ---
 
-### 🔹 Main.java
+### 🔹 Main.java:
 
 User interface (console-based):
 
@@ -71,15 +71,15 @@ User interface (console-based):
 
 ---
 
-## ⚙️ How to Run
+## ⚙️ How to Run?
 
-### 1️⃣ Compile the program
+### 1️⃣ Compile the program:
 
 ```bash
 javac Zone.java ZoneManager.java Main.java
 ```
 
-### 2️⃣ Run the program
+### 2️⃣ Run the program:
 
 ```bash
 java Main
@@ -87,7 +87,7 @@ java Main
 
 ---
 
-## 📋 Menu Example
+## 📋 Menu Example:
 
 ```
 === Zone Management System ===
@@ -100,7 +100,7 @@ java Main
 
 ---
 
-## 🖥️ Sample Output
+## 🖥️ Sample Output:
 
 ```
 Enter Zone ID: 1
@@ -113,7 +113,7 @@ Zone ID: 1, Name: North Zone, Description: Covers northern region
 
 ---
 
-## 🚀 Future Enhancements
+## 🚀 Future Enhancements:
 
 * 💾 File or Database storage (MySQL / SQLite)
 * 🔐 User authentication system
@@ -122,7 +122,7 @@ Zone ID: 1, Name: North Zone, Description: Covers northern region
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies Used:
 
 * Java
 * ArrayList (Collections Framework)
@@ -130,8 +130,8 @@ Zone ID: 1, Name: North Zone, Description: Covers northern region
 
 ---
 
-## 📖 Conclusion
+## 🔥Author:
 
-This project is ideal for beginners to understand:
+[**Bhavisha Ghatwal**](https://github.com/BhavishaGhatwal-10/Group-Management)
 
 * Object-Oriented
