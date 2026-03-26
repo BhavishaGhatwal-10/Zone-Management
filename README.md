@@ -133,5 +133,3 @@ Zone ID: 1, Name: North Zone, Description: Covers northern region
 ## 🔥Author:
 
 [**Bhavisha Ghatwal**](https://github.com/BhavishaGhatwal-10/Group-Management)
-
-* Object-Oriented
